@@ -5,7 +5,7 @@ print("====================================")
 nama = "Ghifari Abid Robbany"
 hobi = "Coding Python & Desain Grafis"
 alamat = "Ngawen"
-kota = "Klaten"
+kota = "Kabupaten Klaten"
 propinsi = "Jawa Tengah"
 
 print("Nama Lengkap :", nama)
